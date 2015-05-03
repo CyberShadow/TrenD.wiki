@@ -9,7 +9,6 @@
     * TrenD did not yet sample these particular commits.  
       Check back in a few hours or days.
     * TrenD failed to build these commits.  
-      This can happen because of a problem with D's source code at the time (missing files, broken makefiles, etc.),  
-      or simply because TrenD doesn't know how to build D's source code from that time.
+      This can happen because of a problem with D's source code at the time (missing files, broken makefiles, etc.), or simply because TrenD doesn't know how to build D's source code from that time.
     * The selected test failed to run for that version of the D source code.  
       This can occur due to e.g. incompatibilities between Valgrind and something D used.
