@@ -1,3 +1,5 @@
+Article: [Is D slim yet?](http://blog.thecybershadow.net/2015/05/05/is-d-slim-yet/)
+
 ## Legend
 
 * Solid (filled) nodes represent individual commits.  
