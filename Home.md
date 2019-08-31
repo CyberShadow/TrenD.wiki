@@ -14,3 +14,4 @@ Article: [Is D slim yet?](http://blog.thecybershadow.net/2015/05/05/is-d-slim-ye
       This can happen because of a problem with D's source code at the time (missing files, broken makefiles, etc.), or simply because TrenD doesn't know how to build D's source code from that time.
     * The selected test failed to run for that version of the D source code.  
       This can occur due to e.g. incompatibilities between Valgrind and something D used.
+  See the tooltip for the node on the right side of a gap for information about omitted commits.
